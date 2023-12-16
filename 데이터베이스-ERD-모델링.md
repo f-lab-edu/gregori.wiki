@@ -8,8 +8,8 @@
 ||name|회원 이름|varchar(255)|||
 ||email|회원 이메일|varchar(255)|||
 ||password|회원 비밀번호|varchar(255)|||
-||status|회원 상태|varchar(255)| |기본: ACTIVATE, 기타: [DEACTIVATE]|
-||authority|회원 권한|varchar(255)| |기본: GENERAL_MEMBER, 기타:[SELLING_MEMBER]|
+||status|회원 상태|varchar(255)||기본: ACTIVATE <br/> 기타: DEACTIVATE|
+||authority|회원 권한|varchar(255)| |기본: GENERAL_MEMBER <br/> 기타: SELLING_MEMBER|
 ||created_at|회원 가입 날짜|timestamp||current_timestamp|
 ||updated_at|회원 수정 날짜|timestamp||current_timestamp|
 
@@ -64,7 +64,7 @@ CREATE TABLE refresh_tokens (
 |FK|member_id|회원 인덱스|bigint|||
 ||business_number|사업자 등록번호|varchar(255)|||
 ||business_name|사업장 이름|varchar(255)|||
-||status|셀러 상태|varchar(255)||기본: OPERATING, 기타:[CLOSED]|
+||status|셀러 상태|varchar(255)||기본: OPERATING <br/> 기타: CLOSED|
 ||created_at|셀러 생성 날짜|timestamp||current_timestamp|
 ||updated_at|셀러 수정 날짜|timestamp||current_timestamp|
 
@@ -101,7 +101,7 @@ CREATE TABLE sellers (
 ||name|상품 이름|varchar(255)|||
 ||price|상품 가격|bigint|||
 ||inventory|상품 재고|bigint|||
-||status|상품 상태|varchar(255)||기본: PRE_SALE, 기타:[ON_SALE, END_OF_SALE]|
+||status|상품 상태|varchar(255)||기본: PRE_SALE <br/> 기타: ON_SALE, END_OF_SALE|
 ||created_at|상품 생성 날짜|timestamp||current_timestamp|
 ||updated_at|상품 수정 날짜|timestamp||current_timestamp|
 
@@ -138,7 +138,7 @@ CREATE TABLE products (
 ||payment_method|지불 방법|varchar(255)|||
 ||payment_amout|지불 금액|bigint|||
 ||delivery_cost|배송비|bigint|||
-||status|주문 상태|varchar(255)||기본: ORDER_COMPLETED, 기타:[ORDER_CANCELED]|
+||status|주문 상태|varchar(255)||기본: ORDER_COMPLETED <br/> 기타: ORDER_CANCELED|
 ||created_at|주문 생성 날짜|timestamp||current_timestamp|
 ||updated_at|주문 수정 날짜|timestamp||current_timestamp|
 
@@ -171,7 +171,7 @@ CREATE TABLE orders (
 ||product_name|상품 이름|varchar(255)|||
 ||product_price|상품 금액|bigint|||
 ||product_count|지불 금액|bigint|||
-||status|주문 상세 상태|varchar(255)||기본: PAYMENT_COMPLETED, 기타:[SHIPMENT_PREPARATION, SHIPPED, DELIVERED]|
+||status|주문 상세 상태|varchar(255)||기본: PAYMENT_COMPLETED <br/> 기타: SHIPMENT_PREPARATION, SHIPPED, DELIVERED|
 ||created_at|주문 상세 생성 날짜|timestamp||current_timestamp|
 ||updated_at|주문 상세 수정 날짜|timestamp||current_timestamp|
 
