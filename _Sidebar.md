@@ -5,6 +5,6 @@
 
 ## 개발 프로세스 및 관리 전략
 
+- GitHub Flow - 깃 브랜치 전략
 - [데이터베이스 명명 규칙](https://github.com/f-lab-edu/gregori/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%AA%85%EB%AA%85-%EA%B7%9C%EC%B9%99)
-* 자바 클래스 명명 규칙
-* GitHub Flow - 깃 브랜치 전략
+- [자바 클래스와 테스트 명명 규칙](https://github.com/f-lab-edu/gregori/wiki/%EC%9E%90%EB%B0%94-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%AA%85%EB%AA%85-%EA%B7%9C%EC%B9%99)
